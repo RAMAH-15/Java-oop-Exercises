@@ -7,3 +7,9 @@ Student Roll Number: 202512499
 ## Q2 (a) - Constructors and `this` Keyword
 - **Constructor:** A special method with the exact same name as the class and no return type, invoked automatically when an object is created with `new` to initialize its fields.
 - **`this` Keyword:** Refers to the current object instance, used mainly to distinguish instance fields from constructor or method parameters that share the same name.
+
+
+## Q3 (a) - Encapsulation and Access Modifiers
+- **Encapsulation:** Bundling data (fields) and methods that operate on that data inside a single class while restricting direct external access to protect object state.
+- **Getters and Setters:** Public methods (`get...` and `set...`) used to read or update `private` fields safely, allowing validation before changing values.
+- **Access Modifiers:** `private` restricts access to inside the same class, `public` allows access from anywhere, and default (no modifier) allows access within the same package.
