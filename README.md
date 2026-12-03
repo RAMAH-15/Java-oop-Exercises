@@ -13,3 +13,8 @@ Student Roll Number: 202512499
 - **Encapsulation:** Bundling data (fields) and methods that operate on that data inside a single class while restricting direct external access to protect object state.
 - **Getters and Setters:** Public methods (`get...` and `set...`) used to read or update `private` fields safely, allowing validation before changing values.
 - **Access Modifiers:** `private` restricts access to inside the same class, `public` allows access from anywhere, and default (no modifier) allows access within the same package.
+
+
+## Q4 (a) - Inheritance and `super` Keyword
+- **Inheritance:** A mechanism where a subclass (child class) acquires fields and methods from a superclass (parent class) using the `extends` keyword to promote code reuse and hierarchical modeling.
+- **`super` Keyword:** Used inside a subclass to call the parent class constructor (`super(...)`) or access parent class fields and methods that are overridden or hidden.
