@@ -18,3 +18,8 @@ Student Roll Number: 202512499
 ## Q4 (a) - Inheritance and `super` Keyword
 - **Inheritance:** A mechanism where a subclass (child class) acquires fields and methods from a superclass (parent class) using the `extends` keyword to promote code reuse and hierarchical modeling.
 - **`super` Keyword:** Used inside a subclass to call the parent class constructor (`super(...)`) or access parent class fields and methods that are overridden or hidden.
+
+## Q5 (a) - Polymorphism, Method Overriding, and Method Overloading
+- **Polymorphism:** The ability of one interface or parent type to take many forms, allowing a parent reference to point to different child objects and execute their specific behavior at runtime.
+- **Method Overriding:** Defining a method in a subclass with the exact same name, return type, and parameters as a method in its superclass to provide a specialized implementation (runtime polymorphism).
+- **Method Overloading:** Defining multiple methods in the same class with the same name but different parameter lists (number, types, or order of parameters) (compile-time polymorphism).
